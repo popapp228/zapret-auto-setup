@@ -2,18 +2,8 @@
 
 Автоматический установщик **zapret-discord-youtube** для Windows с современным GUI, плавной RGB-подсветкой и автоматическим выбором лучшей стратегии обхода блокировок.
 
-![Windows](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+[![Windows 10/11](https://img.shields.io/badge/Windows-10%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/popapp228/zapret-auto-setup/releases/tag/v1.0)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
-
----
-
-## 📥 Скачать
-
-<p align="center">
-  <a href="https://github.com/popapp228/zapret-auto-setup/releases/tag/v1.0">
-    <img src="https://img.shields.io/badge/⬇_СКАЧАТЬ_ДЛЯ_Windows_10%2F11-ZapretAutoSetup.exe-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download ZapretAutoSetup for Windows 10/11">
-  </a>
-</p>
 
 ---
 
@@ -43,7 +33,7 @@
 
 ## 🚀 Быстрый старт
 
-1. Нажми кнопку **«СКАЧАТЬ ДЛЯ Windows 10/11»** выше или скачай файл из раздела [Releases](https://github.com/popapp228/zapret-auto-setup/releases/tag/v1.0).
+1. Нажми на кнопку **Windows 10/11** в самом верху страницы — она скачает **`ZapretAutoSetup.exe`** из релиза `v1.0`. (Или скачай файл вручную из [Releases](https://github.com/popapp228/zapret-auto-setup/releases/tag/v1.0).)
 2. Запусти **`ZapretAutoSetup.exe`** от имени администратора.
 3. Дождись завершения установки → нажми **«Продолжить»**.
 4. На финальном экране оставь галочку **«Запустить Zapret»** и нажми **«Готово»**.
