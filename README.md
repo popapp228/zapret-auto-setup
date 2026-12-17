@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/popapp228/zapret-auto-setup/releases/tag/v1.0">
-    <img src="https://img.shields.io/badge/⬇_СКАЧАТЬ_ZapretAutoSetup.exe-v1.0-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download ZapretAutoSetup">
+    <img src="https://img.shields.io/badge/⬇_СКАЧАТЬ_ДЛЯ_Windows_10%2F11-ZapretAutoSetup.exe-2ea44f?style=for-the-badge&logo=windows&logoColor=white" alt="Download ZapretAutoSetup for Windows 10/11">
   </a>
 </p>
 
@@ -43,7 +43,7 @@
 
 ## 🚀 Быстрый старт
 
-1. Нажми кнопку **«СКАЧАТЬ ZapretAutoSetup.exe»** выше или скачай файл из раздела [Releases](https://github.com/popapp228/zapret-auto-setup/releases/tag/v1.0).
+1. Нажми кнопку **«СКАЧАТЬ ДЛЯ Windows 10/11»** выше или скачай файл из раздела [Releases](https://github.com/popapp228/zapret-auto-setup/releases/tag/v1.0).
 2. Запусти **`ZapretAutoSetup.exe`** от имени администратора.
 3. Дождись завершения установки → нажми **«Продолжить»**.
 4. На финальном экране оставь галочку **«Запустить Zapret»** и нажми **«Готово»**.
@@ -59,23 +59,3 @@
 - Живой лог установки
 - Подпись **by: popapp228**
 - Кнопки **Telegram канал** и **мой юз!** — открываются в Telegram (если запущен) или в браузере
-
----
-
-## 🔗 Ссылки
-
-- **Telegram канал:** [@popapp228](https://t.me/popapp228)
-- **Telegram юзер:** [@popapp228_steam](https://t.me/popapp228_steam)
-- **Оригинальный zapret-discord-youtube:** [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube)
-
----
-
-## 👤 Автор
-
-**by: popapp228**
-
----
-
-## ⚠️ Примечание
-
-Программа использует [Flowseal/zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) и распространяется в ознакомительных целях. Используйте на свой страх и риск.
